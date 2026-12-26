@@ -10,6 +10,10 @@ Example running in Zed's agent terminal:
 
 ![in-zed](./screenshots/in-zed.png)
 
+## Example use
+
+See [harness.sh](./docker/harness.sh) for an example of how to spawn.  The example includes using my [custom MCP wrapper](https://github.com/danielhstahl/mact) for [act](https://github.com/nektos/act) which can add rigor to the harness.  
+
 ## Global configuration
 
 [models.json](./models.json) should go in your .pi/agents directory.  
