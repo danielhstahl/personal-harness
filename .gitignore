@@ -1,1 +1,12 @@
 .transcripts/
+.fathom/*
+!.fathom/reviews/
+!.fathom/ratchet.toml
+!.fathom/LAYOUT.md
+.fathom/**/*.tmp
+.fathom/**/*.sqlite3-*
+.pi/*
+mact.log
+# act-mcp evidence (local only)
+.evidence/
+.act-mcp.lock
